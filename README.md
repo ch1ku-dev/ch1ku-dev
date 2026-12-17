@@ -1,76 +1,38 @@
-<div align="center">
+<sub>ch1ku-dev &nbsp;&middot;&nbsp; Kolkata, India</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png" />
-  <img src="assets/hero-dark.png" alt="Soumen Mandal (ch1ku-dev) — Learning Python & AI, exploring automation, software fundamentals, and creative visual work" width="880" />
-</picture>
+# Soumen Mandal
 
-<br /><br />
+> *Exploring programming, AI engineering, and creative technology.*
 
-[About](#about) &nbsp;&middot;&nbsp; [Technologies](#technologies) &nbsp;&middot;&nbsp; [Currently Building](#currently-building) &nbsp;&middot;&nbsp; [Statistics](#github-statistics) &nbsp;&middot;&nbsp; [Creative](#creative-background) &nbsp;&middot;&nbsp; [Connect](#connect)
-
-</div>
-
----
+<br />
 
 ### About
 
-I'm **Soumen Mandal** (`ch1ku-dev`), based in Kolkata, India. I'm learning **Python** and strengthening my programming fundamentals, with a growing interest in **AI, LLMs, automation, and AI engineering**. Rather than collecting technologies on paper, I prefer building small, practical things to see how systems actually work—alongside a creative background in video editing and visual design.
+I'm currently building a foundation in **Python**, **AI engineering**, and software development&mdash;learning by writing small programs and understanding how systems work from the inside.
+
+My background is in **video editing** and visual creativity. Thinking in pacing, framing, and clarity still shapes how I approach anything I build.
 
 ---
 
-### Technologies
+### Current Focus
 
-| Category | Technologies | Status |
-| :--- | :--- | :--- |
-| **Currently focusing on** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/8B9DFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/python/4F46E5" /><img src="https://cdn.simpleicons.org/python/8B9DFF" width="15" height="15" alt="Python" /></picture> **Python** | Actively learning and building |
-| **Exploring** | `AI` &middot; `LLMs` &middot; `Automation` &middot; `AI Engineering` | Studying concepts &amp; workflows |
-| **Fundamentals** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/D4D4D8" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/cplusplus/3F3F46" /><img src="https://cdn.simpleicons.org/cplusplus/D4D4D8" width="15" height="15" alt="C++" /></picture> C++ &nbsp;&middot;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/D4D4D8" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/html5/3F3F46" /><img src="https://cdn.simpleicons.org/html5/D4D4D8" width="15" height="15" alt="HTML" /></picture> HTML &nbsp;&middot;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/D4D4D8" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/css/3F3F46" /><img src="https://cdn.simpleicons.org/css/D4D4D8" width="15" height="15" alt="CSS" /></picture> CSS &nbsp;&middot;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/D4D4D8" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/javascript/3F3F46" /><img src="https://cdn.simpleicons.org/javascript/D4D4D8" width="15" height="15" alt="JavaScript" /></picture> JavaScript | Basic programming &amp; web foundations |
-| **Tools** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/D4D4D8" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/git/3F3F46" /><img src="https://cdn.simpleicons.org/git/D4D4D8" width="15" height="15" alt="Git" /></picture> Git &nbsp;&middot;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/D4D4D8" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/3F3F46" /><img src="https://cdn.simpleicons.org/github/D4D4D8" width="15" height="15" alt="GitHub" /></picture> GitHub | Comfortable in daily workflow |
+- **Python** &mdash; core fundamentals, scripting, and problem-solving
+- **AI &amp; LLMs** &mdash; studying language models, automation, and AI engineering workflows
+- **Foundations** &mdash; working familiarity with C++, HTML, CSS, JavaScript, and Git
+- **Visual Craft** &mdash; video editing and motion design with Premiere Pro, After Effects, Photoshop, and Illustrator
 
 ---
 
-### Currently Building
+### Selected Work
 
-Right now, I'm focused on strengthening my Python fundamentals through small scripts, automation experiments, and early exploration with LLM APIs before publishing dedicated Python and AI repositories.
+**[Video-Editing-Portfolio](https://github.com/ch1ku-dev/Video-Editing-Portfolio)** &nbsp;&mdash;&nbsp; [soumen-mandal.vercel.app](https://soumen-mandal.vercel.app)
 
-Most of my earlier public repository commits come from building and maintaining my creative portfolio site, while new software work is actively taking shape.
+Creative portfolio showcasing motion graphics and short-form video edits, built with Next.js, TypeScript, and GSAP.
 
----
-
-### GitHub Statistics
-
-<div align="center">
-  <a href="https://github.com/ch1ku-dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&disable_animations=true&hide_border=false&border_color=21262D&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA&icon_color=8B9DFF&ring_color=8B9DFF" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&disable_animations=true&hide_border=false&border_color=E4E4E7&bg_color=00000000&title_color=09090B&text_color=52525B&icon_color=4F46E5&ring_color=4F46E5" />
-      <img height="158" src="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&disable_animations=true&hide_border=false&border_color=21262D&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA&icon_color=8B9DFF&ring_color=8B9DFF" alt="GitHub statistics for ch1ku-dev" />
-    </picture>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/ch1ku-dev?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&disable_animations=true&hide_border=false&border_color=21262D&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&disable_animations=true&hide_border=false&border_color=E4E4E7&bg_color=00000000&title_color=09090B&text_color=52525B" />
-      <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&disable_animations=true&hide_border=false&border_color=21262D&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA" alt="Most-used languages across ch1ku-dev public repositories" />
-    </picture>
-  </a>
-  <br />
-  <sub>Language totals reflect earlier public web files while new Python and AI repositories are in progress.</sub>
-</div>
-
----
-
-### Creative Background
-
-Outside of code, I work in **video editing** and **visual design** using **Adobe Premiere Pro**, **Adobe After Effects**, **Adobe Photoshop**, and **Adobe Illustrator**—focusing on pacing, clean motion graphics, and visual storytelling.
-
-[Creative portfolio &rarr;](https://soumen-mandal.vercel.app)
+<sub>Python and AI experiments are currently kept local while taking shape.</sub>
 
 ---
 
 ### Connect
 
-[GitHub](https://github.com/ch1ku-dev) &nbsp;&middot;&nbsp; [Portfolio](https://soumen-mandal.vercel.app) &nbsp;&middot;&nbsp; [sm2007153@gmail.com](mailto:sm2007153@gmail.com) &nbsp;&middot;&nbsp; <sub>Kolkata, India</sub>
+[soumen-mandal.vercel.app](https://soumen-mandal.vercel.app) &nbsp;&middot;&nbsp; [sm2007153@gmail.com](mailto:sm2007153@gmail.com) &nbsp;&middot;&nbsp; [Instagram](https://www.instagram.com/urs_ch1ku/) &nbsp;&middot;&nbsp; [Fiverr](https://www.fiverr.com/soum3n)
