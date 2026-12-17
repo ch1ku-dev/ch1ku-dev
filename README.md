@@ -74,5 +74,3 @@ Video editing portfolio showcasing creative work.
 <a href="https://github.com/ch1ku-dev">GitHub</a>
 
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
-
-<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ch1ku-dev">GitSkins</a></sub>
