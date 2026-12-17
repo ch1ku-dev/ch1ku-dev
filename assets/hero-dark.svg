@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Soumen Mandal (ch1ku-dev) — Developer focusing on Python, Artificial Intelligence, and Software Development">
+  <defs>
+    <linearGradient id="bg-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E14" />
+      <stop offset="100%" stop-color="#0F141D" />
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="84%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.10" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#161C28" stroke-width="0.75" />
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="838" height="218" rx="12" fill="url(#bg-grad-dark)" stroke="#1E2634" stroke-width="1" />
+  <rect x="1" y="1" width="838" height="218" rx="12" fill="url(#grid-dark)" opacity="0.65" />
+  <rect x="1" y="1" width="838" height="218" rx="12" fill="url(#glow-dark)" />
+
+  <!-- Top metadata bar -->
+  <text x="36" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#94A3B8">
+    ch1ku-dev <tspan fill="#475569">/</tspan> <tspan fill="#64748B">profile</tspan>
+  </text>
+
+  <circle cx="634" cy="30" r="3.5" fill="#34D399" />
+  <circle cx="634" cy="30" r="6.5" fill="#34D399" opacity="0.18" />
+  <text x="648" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.3" fill="#94A3B8">
+    PYTHON &amp; AI FOCUS
+  </text>
+
+  <line x1="36" y1="50" x2="804" y2="50" stroke="#1C2432" stroke-width="1" />
+
+  <!-- Subtle right-side geometric network motif -->
+  <g transform="translate(656, 74)" opacity="0.9">
+    <circle cx="72" cy="56" r="52" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4" />
+    <circle cx="72" cy="56" r="30" fill="none" stroke="#1E293B" stroke-width="1" />
+    <line x1="24" y1="34" x2="72" y2="56" stroke="#334155" stroke-width="1" />
+    <line x1="72" y1="56" x2="118" y2="28" stroke="#334155" stroke-width="1" />
+    <line x1="72" y1="56" x2="108" y2="92" stroke="#334155" stroke-width="1" />
+    <line x1="24" y1="34" x2="40" y2="90" stroke="#1E293B" stroke-width="1" />
+    <line x1="40" y1="90" x2="108" y2="92" stroke="#1E293B" stroke-width="1" />
+    <circle cx="24" cy="34" r="3.5" fill="#38BDF8" opacity="0.85" />
+    <circle cx="72" cy="56" r="4.5" fill="#0B0E14" stroke="#38BDF8" stroke-width="1.5" />
+    <circle cx="118" cy="28" r="3" fill="#818CF8" opacity="0.8" />
+    <circle cx="108" cy="92" r="3" fill="#64748B" />
+    <circle cx="40" cy="90" r="2.5" fill="#475569" />
+  </g>
+
+  <!-- Primary identity typography -->
+  <text x="36" y="108" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">
+    Soumen Mandal
+  </text>
+
+  <text x="36" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#CBD5E1">
+    <tspan fill="#38BDF8" font-weight="600">Developer</tspan>
+    <tspan fill="#475569">  //  </tspan>
+    <tspan>Python</tspan>
+    <tspan fill="#475569"> · </tspan>
+    <tspan>Artificial Intelligence</tspan>
+    <tspan fill="#475569"> · </tspan>
+    <tspan>Software Development</tspan>
+  </text>
+
+  <rect x="36" y="156" width="240" height="1.5" fill="url(#accent-line-dark)" />
+
+  <text x="36" y="182" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">
+    Learning by building, experimenting, and understanding how systems work.
+  </text>
+</svg>
