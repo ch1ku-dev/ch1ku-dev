@@ -3,18 +3,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png" />
-  <img src="assets/hero-dark.png" alt="Soumen Mandal — Developer focusing on Python and Artificial Intelligence" width="880" />
+  <img src="assets/hero-dark.png" alt="Soumen Mandal — Developer focusing on Python, Artificial Intelligence, and Software Development" width="880" />
 </picture>
 
 <br /><br />
 
 <p>
-  <a href="#about-me">About</a> &nbsp;&middot;&nbsp;
-  <a href="#technologies">Technologies</a> &nbsp;&middot;&nbsp;
-  <a href="#selected-projects">Projects</a> &nbsp;&middot;&nbsp;
-  <a href="#github-statistics">GitHub Stats</a> &nbsp;&middot;&nbsp;
-  <a href="https://soumen-mandal.vercel.app">Portfolio</a> &nbsp;&middot;&nbsp;
-  <a href="#connect">Contact</a>
+  <a href="#about-me">About</a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="#technologies">Technologies</a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="#github-statistics">Statistics</a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="#creative-background">Creative</a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://soumen-mandal.vercel.app">Portfolio</a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="#connect">Connect</a>
 </p>
 
 </div>
@@ -26,11 +26,11 @@
 ### About Me
 
 <p>
-  I'm <strong>Soumen Mandal</strong> (<code>ch1ku-dev</code>), an aspiring software developer from Kolkata, India. My primary focus is learning <strong>Python</strong> and building practical software projects from the ground up.
+  I'm <strong>Soumen Mandal</strong> (<code>ch1ku-dev</code>), a developer based in Kolkata, India.
 </p>
 
 <p>
-  Alongside core programming, I'm exploring <strong>Artificial Intelligence</strong> and <strong>LLMs</strong>—experimenting with how modern models work and how software systems fit together.
+  I'm building a foundation in software engineering with <strong>Python</strong>&mdash;writing practical scripts, practicing problem-solving, and learning clean code structure. Alongside that, I'm exploring <strong>Artificial Intelligence</strong> and <strong>LLMs</strong> to understand how modern models and APIs work in real applications.
 </p>
 
 </div>
@@ -41,18 +41,20 @@
 
 ### Technologies
 
-<p>
-  <strong>Core Focus</strong><br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/818CF8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/python/4F46E5" />
-    <img src="https://cdn.simpleicons.org/python/818CF8" width="24" height="24" alt="Python" />
-  </picture>
-  <br />
-  <strong>Python</strong>
-</p>
-
-<br />
+<table>
+  <tr>
+    <td align="center" width="240">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/8B9DFF" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/python/4F46E5" />
+        <img src="https://cdn.simpleicons.org/python/8B9DFF" width="28" height="28" alt="Python" />
+      </picture>
+      <br />
+      <strong>Python</strong><br />
+      <sub>Core focus &middot; actively building</sub>
+    </td>
+  </tr>
+</table>
 
 <p>
   <strong>Exploring</strong><br />
@@ -61,84 +63,73 @@
 
 <br />
 
-<p>
-  <strong>Additional Knowledge</strong><br />
-  <sub>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/A1A1AA" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/cplusplus/52525B" />
-      <img src="https://cdn.simpleicons.org/cplusplus/A1A1AA" width="14" height="14" alt="C++" />
-    </picture>
-    C++ (basics) &nbsp;&middot;&nbsp;
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/A1A1AA" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/html5/52525B" />
-      <img src="https://cdn.simpleicons.org/html5/A1A1AA" width="14" height="14" alt="HTML" />
-    </picture>
-    HTML &nbsp;&middot;&nbsp;
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/A1A1AA" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/css/52525B" />
-      <img src="https://cdn.simpleicons.org/css/A1A1AA" width="14" height="14" alt="CSS" />
-    </picture>
-    CSS &nbsp;&middot;&nbsp;
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/A1A1AA" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/javascript/52525B" />
-      <img src="https://cdn.simpleicons.org/javascript/A1A1AA" width="14" height="14" alt="JavaScript" />
-    </picture>
-    JavaScript (fundamentals)
-  </sub>
-</p>
+<p><strong>Additional Knowledge</strong></p>
 
-<br />
+<table>
+  <tr>
+    <td align="center" width="120">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/D4D4D8" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/cplusplus/3F3F46" />
+        <img src="https://cdn.simpleicons.org/cplusplus/D4D4D8" width="20" height="20" alt="C++" />
+      </picture>
+      <br />
+      <sub><strong>C++</strong><br />basics</sub>
+    </td>
+    <td align="center" width="120">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/D4D4D8" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/html5/3F3F46" />
+        <img src="https://cdn.simpleicons.org/html5/D4D4D8" width="20" height="20" alt="HTML" />
+      </picture>
+      <br />
+      <sub><strong>HTML</strong><br />fundamentals</sub>
+    </td>
+    <td align="center" width="120">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/D4D4D8" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/css/3F3F46" />
+        <img src="https://cdn.simpleicons.org/css/D4D4D8" width="20" height="20" alt="CSS" />
+      </picture>
+      <br />
+      <sub><strong>CSS</strong><br />fundamentals</sub>
+    </td>
+    <td align="center" width="120">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/D4D4D8" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/javascript/3F3F46" />
+        <img src="https://cdn.simpleicons.org/javascript/D4D4D8" width="20" height="20" alt="JavaScript" />
+      </picture>
+      <br />
+      <sub><strong>JavaScript</strong><br />fundamentals</sub>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <strong>Tools</strong><br />
-  <sub>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/A1A1AA" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/git/52525B" />
-      <img src="https://cdn.simpleicons.org/git/A1A1AA" width="14" height="14" alt="Git" />
-    </picture>
-    Git &nbsp;&middot;&nbsp;
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/A1A1AA" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/52525B" />
-      <img src="https://cdn.simpleicons.org/github/A1A1AA" width="14" height="14" alt="GitHub" />
-    </picture>
-    GitHub &nbsp;&middot;&nbsp;
-    VS Code
-  </sub>
-</p>
+<p><strong>Tools</strong></p>
 
-</div>
-
----
-
-<div align="center">
-
-### Selected Projects
-
-<p>
-  <strong><a href="https://github.com/ch1ku-dev/3d-portfolio">3d-portfolio</a></strong> &nbsp;&middot;&nbsp; <sub><code>Experimental</code></sub>
-</p>
-
-<p>
-  An interactive 3D web exhibition built to explore scroll-driven camera trajectories, custom GLSL shaders, procedural planet textures, and WebGL rendering performance. Includes a Playwright and Chromium frame-time benchmark suite (<a href="https://github.com/ch1ku-dev/3d-portfolio/blob/redesign-v2/docs/webgl-performance.md"><code>webgl-performance.md</code></a>).
-</p>
-
-<p>
-  <sub><code>Next.js</code> &middot; <code>React</code> &middot; <code>TypeScript</code> &middot; <code>Three.js</code> &middot; <code>React Three Fiber</code> &middot; <code>GSAP</code> &middot; <code>Playwright</code></sub>
-</p>
-
-<p>
-  <a href="https://github.com/ch1ku-dev/3d-portfolio">View Repository &rarr;</a>
-</p>
-
-<br />
-
-<sub>Python and AI projects are currently in early development and will be featured here as they mature.</sub>
+<table>
+  <tr>
+    <td align="center" width="120">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/D4D4D8" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/git/3F3F46" />
+        <img src="https://cdn.simpleicons.org/git/D4D4D8" width="20" height="20" alt="Git" />
+      </picture>
+      <br />
+      <sub><strong>Git</strong><br />version control</sub>
+    </td>
+    <td align="center" width="120">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/D4D4D8" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/3F3F46" />
+        <img src="https://cdn.simpleicons.org/github/D4D4D8" width="20" height="20" alt="GitHub" />
+      </picture>
+      <br />
+      <sub><strong>GitHub</strong><br />repositories</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -151,16 +142,17 @@
 <p>
   <a href="https://github.com/ch1ku-dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA&icon_color=818CF8&ring_color=818CF8" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=09090B&text_color=52525B&icon_color=4F46E5&ring_color=4F46E5" />
-      <img height="158" src="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA&icon_color=818CF8&ring_color=818CF8" alt="GitHub statistics for ch1ku-dev" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&disable_animations=true&hide_border=false&border_color=21262D&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA&icon_color=8B9DFF&ring_color=8B9DFF" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&disable_animations=true&hide_border=false&border_color=E4E4E7&bg_color=00000000&title_color=09090B&text_color=52525B&icon_color=4F46E5&ring_color=4F46E5" />
+      <img height="160" src="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&disable_animations=true&hide_border=false&border_color=21262D&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA&icon_color=8B9DFF&ring_color=8B9DFF" alt="GitHub statistics for ch1ku-dev" />
     </picture>
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/ch1ku-dev?tab=repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&hide_border=true&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&hide_border=true&bg_color=00000000&title_color=09090B&text_color=52525B" />
-      <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&hide_border=true&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA" alt="Most-used languages across ch1ku-dev repositories" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&disable_animations=true&hide_border=false&border_color=21262D&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&disable_animations=true&hide_border=false&border_color=E4E4E7&bg_color=00000000&title_color=09090B&text_color=52525B" />
+      <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&disable_animations=true&hide_border=false&border_color=21262D&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA" alt="Most-used languages across ch1ku-dev public repositories" />
     </picture>
   </a>
 </p>
@@ -168,14 +160,14 @@
 <p>
   <a href="https://github.com/ch1ku-dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ch1ku-dev&hide_border=true&background=00000000&ring=818CF8&fire=818CF8&currStreakLabel=F4F4F5&currStreakNum=F4F4F5&sideLabels=A1A1AA&sideNums=E4E4E7&dates=71717A&stroke=27272A" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ch1ku-dev&hide_border=true&background=00000000&ring=4F46E5&fire=4F46E5&currStreakLabel=09090B&currStreakNum=09090B&sideLabels=52525B&sideNums=18181B&dates=71717A&stroke=E4E4E7" />
-      <img height="158" src="https://streak-stats.demolab.com?user=ch1ku-dev&hide_border=true&background=00000000&ring=818CF8&fire=818CF8&currStreakLabel=F4F4F5&currStreakNum=F4F4F5&sideLabels=A1A1AA&sideNums=E4E4E7&dates=71717A&stroke=27272A" alt="GitHub contribution streak for ch1ku-dev" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ch1ku-dev&disable_animations=true&hide_border=false&border=21262D&background=00000000&ring=8B9DFF&fire=8B9DFF&currStreakLabel=F4F4F5&currStreakNum=F4F4F5&sideLabels=A1A1AA&sideNums=E4E4E7&dates=71717A&stroke=21262D" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ch1ku-dev&disable_animations=true&hide_border=false&border=E4E4E7&background=00000000&ring=4F46E5&fire=4F46E5&currStreakLabel=09090B&currStreakNum=09090B&sideLabels=52525B&sideNums=18181B&dates=71717A&stroke=E4E4E7" />
+      <img height="160" src="https://streak-stats.demolab.com?user=ch1ku-dev&disable_animations=true&hide_border=false&border=21262D&background=00000000&ring=8B9DFF&fire=8B9DFF&currStreakLabel=F4F4F5&currStreakNum=F4F4F5&sideLabels=A1A1AA&sideNums=E4E4E7&dates=71717A&stroke=21262D" alt="GitHub contribution streak for ch1ku-dev" />
     </picture>
   </a>
 </p>
 
-<sub>If external stats cards are temporarily unavailable, view live repositories on <a href="https://github.com/ch1ku-dev">github.com/ch1ku-dev</a>.</sub>
+<sub>Statistics reflect public repository history while Python and AI work is underway. View live activity on <a href="https://github.com/ch1ku-dev">github.com/ch1ku-dev</a>.</sub>
 
 </div>
 
@@ -186,7 +178,7 @@
 ### Creative Background
 
 <p>
-  Outside of software development, I have freelance experience in <strong>video editing</strong> and visual post-production (Premiere Pro, After Effects, Photoshop, Illustrator).
+  Outside of software development, I have freelance experience in <strong>video editing</strong> and visual post-production (Premiere Pro, After Effects, Photoshop, Illustrator). That background shaped how I approach pacing, visual clarity, and delivering on deadlines.
 </p>
 
 <p>
