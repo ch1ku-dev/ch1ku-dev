@@ -1,76 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Soumen Mandal (ch1ku-dev) — Developer focusing on Python, Artificial Intelligence, and Software Development">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" width="880" height="310" role="img" aria-label="Soumen Mandal (ch1ku-dev) — Developer focusing on Python, Artificial Intelligence, and Software Development">
   <defs>
-    <linearGradient id="bg-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0E14" />
-      <stop offset="100%" stop-color="#0F141D" />
+    <linearGradient id="hero-bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D" />
+      <stop offset="55%" stop-color="#0D0F17" />
+      <stop offset="100%" stop-color="#0A0C12" />
     </linearGradient>
-    <radialGradient id="glow-dark" cx="84%" cy="28%" r="45%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.10" />
-      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    <radialGradient id="glow-violet-d" cx="14%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#09090D" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7" />
-      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.3" />
-      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    <radialGradient id="glow-cyan-d" cx="86%" cy="82%" r="52%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#09090D" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-bar-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
-    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#161C28" stroke-width="0.75" />
+    <linearGradient id="card-top-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.9" />
+    </linearGradient>
+    <pattern id="dot-grid-d" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#27273A" opacity="0.7" />
     </pattern>
   </defs>
 
-  <!-- Base container -->
-  <rect x="1" y="1" width="838" height="218" rx="12" fill="url(#bg-grad-dark)" stroke="#1E2634" stroke-width="1" />
-  <rect x="1" y="1" width="838" height="218" rx="12" fill="url(#grid-dark)" opacity="0.65" />
-  <rect x="1" y="1" width="838" height="218" rx="12" fill="url(#glow-dark)" />
+  <!-- Outer studio frame -->
+  <rect x="1" y="1" width="878" height="308" rx="14" fill="url(#hero-bg-d)" stroke="#232636" stroke-width="1.2" />
+  <rect x="1" y="1" width="878" height="308" rx="14" fill="url(#dot-grid-d)" />
+  <rect x="1" y="1" width="878" height="308" rx="14" fill="url(#glow-violet-d)" />
+  <rect x="1" y="1" width="878" height="308" rx="14" fill="url(#glow-cyan-d)" />
 
-  <!-- Top metadata bar -->
-  <text x="36" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#94A3B8">
-    ch1ku-dev <tspan fill="#475569">/</tspan> <tspan fill="#64748B">profile</tspan>
+  <!-- Top studio window bar -->
+  <circle cx="28" cy="24" r="4.5" fill="#3F3F46" />
+  <circle cx="44" cy="24" r="4.5" fill="#52525B" />
+  <circle cx="60" cy="24" r="4.5" fill="#6D28D9" opacity="0.9" />
+
+  <rect x="348" y="12" width="184" height="22" rx="6" fill="#131520" stroke="#252839" stroke-width="1" />
+  <text x="440" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#A1A1AA">
+    ~/ch1ku-dev/profile.py
   </text>
 
-  <circle cx="634" cy="30" r="3.5" fill="#34D399" />
-  <circle cx="634" cy="30" r="6.5" fill="#34D399" opacity="0.18" />
-  <text x="648" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.3" fill="#94A3B8">
+  <circle cx="710" cy="24" r="3.5" fill="#34D399" />
+  <circle cx="710" cy="24" r="7" fill="#34D399" opacity="0.16" />
+  <text x="724" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2" fill="#A1A1AA">
     PYTHON &amp; AI FOCUS
   </text>
 
-  <line x1="36" y1="50" x2="804" y2="50" stroke="#1C2432" stroke-width="1" />
+  <line x1="1" y1="44" x2="879" y2="44" stroke="#1E2030" stroke-width="1" />
 
-  <!-- Subtle right-side geometric network motif -->
-  <g transform="translate(656, 74)" opacity="0.9">
-    <circle cx="72" cy="56" r="52" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4" />
-    <circle cx="72" cy="56" r="30" fill="none" stroke="#1E293B" stroke-width="1" />
-    <line x1="24" y1="34" x2="72" y2="56" stroke="#334155" stroke-width="1" />
-    <line x1="72" y1="56" x2="118" y2="28" stroke="#334155" stroke-width="1" />
-    <line x1="72" y1="56" x2="108" y2="92" stroke="#334155" stroke-width="1" />
-    <line x1="24" y1="34" x2="40" y2="90" stroke="#1E293B" stroke-width="1" />
-    <line x1="40" y1="90" x2="108" y2="92" stroke="#1E293B" stroke-width="1" />
-    <circle cx="24" cy="34" r="3.5" fill="#38BDF8" opacity="0.85" />
-    <circle cx="72" cy="56" r="4.5" fill="#0B0E14" stroke="#38BDF8" stroke-width="1.5" />
-    <circle cx="118" cy="28" r="3" fill="#818CF8" opacity="0.8" />
-    <circle cx="108" cy="92" r="3" fill="#64748B" />
-    <circle cx="40" cy="90" r="2.5" fill="#475569" />
-  </g>
+  <!-- Left column: Editorial Typography -->
+  <rect x="36" y="68" width="276" height="22" rx="5" fill="#161426" stroke="#4C1D95" stroke-width="0.8" />
+  <text x="48" y="82.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#C4B5FD">
+    DEVELOPER · PYTHON · AI SYSTEMS
+  </text>
 
-  <!-- Primary identity typography -->
-  <text x="36" y="108" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">
+  <text x="36" y="138" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#FAFAFA">
     Soumen Mandal
   </text>
 
-  <text x="36" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#CBD5E1">
-    <tspan fill="#38BDF8" font-weight="600">Developer</tspan>
-    <tspan fill="#475569">  //  </tspan>
-    <tspan>Python</tspan>
-    <tspan fill="#475569"> · </tspan>
-    <tspan>Artificial Intelligence</tspan>
-    <tspan fill="#475569"> · </tspan>
-    <tspan>Software Development</tspan>
+  <rect x="36" y="152" width="250" height="2" rx="1" fill="url(#accent-bar-d)" />
+
+  <text x="36" y="184" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#D4D4D8">
+    Learning by building, testing ideas in code, and exploring
+  </text>
+  <text x="36" y="206" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#D4D4D8">
+    how Python and AI systems work under the hood.
   </text>
 
-  <rect x="36" y="156" width="240" height="1.5" fill="url(#accent-line-dark)" />
-
-  <text x="36" y="182" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">
-    Learning by building, experimenting, and understanding how systems work.
+  <!-- Bottom left metadata strip -->
+  <line x1="36" y1="246" x2="478" y2="246" stroke="#1E2030" stroke-width="1" />
+  <text x="36" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717A">
+    LOC <tspan fill="#E4E4E7">Kolkata, IN</tspan>
+    <tspan fill="#3F3F46">  |  </tspan>
+    CORE <tspan fill="#A78BFA">Python · AI</tspan>
+    <tspan fill="#3F3F46">  |  </tspan>
+    BASE <tspan fill="#38BDF8">C++ · Web</tspan>
   </text>
+
+  <!-- Right column: Layered Developer Studio Code + Graph Panel -->
+  <g transform="translate(508, 66)">
+    <!-- Subtle geometric coordinate frame behind editor card -->
+    <circle cx="308" cy="24" r="46" fill="none" stroke="#222538" stroke-width="1" stroke-dasharray="3 4" />
+    <circle cx="308" cy="24" r="22" fill="none" stroke="#2E324B" stroke-width="1" />
+    <circle cx="332" cy="184" r="34" fill="none" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Main editor card -->
+    <rect x="0" y="6" width="336" height="210" rx="10" fill="#11131C" stroke="#282C40" stroke-width="1.2" />
+    <rect x="0" y="6" width="336" height="3" rx="1.5" fill="url(#card-top-d)" />
+
+    <!-- Editor header -->
+    <text x="16" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#71717A">
+      focus.py
+    </text>
+    <text x="274" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#38BDF8">
+      UTF-8 · PY
+    </text>
+    <line x1="0" y1="40" x2="336" y2="40" stroke="#1E2130" stroke-width="1" />
+
+    <!-- Code lines -->
+    <text x="16" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#52525B">01<tspan x="42" fill="#6B7280"># developer profile config</tspan></text>
+    <text x="16" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#52525B">02<tspan x="42" fill="#38BDF8">profile</tspan><tspan fill="#E4E4E7"> = {</tspan></text>
+    <text x="16" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#52525B">03<tspan x="56" fill="#A78BFA">"focus"</tspan><tspan fill="#E4E4E7">: [</tspan><tspan fill="#34D399">"Python"</tspan><tspan fill="#E4E4E7">, </tspan><tspan fill="#34D399">"AI"</tspan><tspan fill="#E4E4E7">],</tspan></text>
+    <text x="16" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#52525B">04<tspan x="56" fill="#A78BFA">"explore"</tspan><tspan fill="#E4E4E7">: [</tspan><tspan fill="#34D399">"LLMs"</tspan><tspan fill="#E4E4E7">, </tspan><tspan fill="#34D399">"APIs"</tspan><tspan fill="#E4E4E7">],</tspan></text>
+    <text x="16" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#52525B">05<tspan x="56" fill="#A78BFA">"basics"</tspan><tspan fill="#E4E4E7">: [</tspan><tspan fill="#FBBF24">"C++"</tspan><tspan fill="#E4E4E7">, </tspan><tspan fill="#FBBF24">"Web"</tspan><tspan fill="#E4E4E7">],</tspan></text>
+    <text x="16" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#52525B">06<tspan x="56" fill="#A78BFA">"mode"</tspan><tspan fill="#E4E4E7">: </tspan><tspan fill="#34D399">"build_and_learn"</tspan></text>
+    <text x="16" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#52525B">07<tspan x="42" fill="#E4E4E7">}</tspan></text>
+    <text x="16" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#52525B">08<tspan x="42" fill="#38BDF8">ship_experiments</tspan><tspan fill="#E4E4E7">(</tspan><tspan fill="#A78BFA">profile</tspan><tspan fill="#E4E4E7">)</tspan></text>
+
+    <!-- Accent node indicators -->
+    <circle cx="318" cy="196" r="3" fill="#A78BFA" />
+    <circle cx="304" cy="196" r="3" fill="#38BDF8" opacity="0.8" />
+  </g>
 </svg>
