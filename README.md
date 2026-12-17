@@ -1,147 +1,109 @@
 <div align="center">
 
-<sub><code>KOLKATA, INDIA</code></sub>
+# Hey, I'm Soumen (`ch1ku-dev`)
 
-<h1>Hey, I'm Soumen.</h1>
-
-<p>
-  Building, learning, and experimenting at the intersection of code, motion, and AI.
-</p>
-
-<a href="https://github.com/chiku1006">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=460&height=34&lines=Exploring+AI+Engineering;Building+with+Python;Creative+Coding;Turning+Ideas+Into+Projects" alt="Animated typing text: Exploring AI Engineering, Building with Python, Creative Coding, Turning Ideas Into Projects" />
-</a>
-
-<p>
-  <a href="https://soumen-mandal.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-soumen--mandal.vercel.app-18181B?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=6D28D9" alt="Visit Soumen Mandal's portfolio at soumen-mandal.vercel.app" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/chiku1006">
-    <img src="https://img.shields.io/badge/GitHub-@chiku1006-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=27272A" alt="Visit Soumen Mandal's GitHub profile @chiku1006" />
-  </a>
-</p>
+**Python & AI Developer (in progress) &middot; Freelance Video Editor**
 
 </div>
 
----
-
-### About Me
-
-I'm **Soumen Mandal** (also creating under **Chiku**) from Kolkata, India. With a background in video editing and motion design, I'm steadily expanding into software development, creative coding, Python, and AI engineering.
-
-I learn best by building practical experiments—taking an idea, figuring out how the pieces fit together, and refining it until it feels clean and intentional. Whether I'm pacing a video edit, animating a web interface, or writing Python code, I care about craft, clarity, and making things that actually work.
-
-### Tech & Tools
-
-<table>
-  <tr>
-    <td width="190" valign="top"><strong>Web &amp; Creative Code</strong><br /><sub>Used in projects</sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-18181B?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Three.js-18181B?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" alt="Three.js" />
-      <img src="https://img.shields.io/badge/GSAP-18181B?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
-    </td>
-  </tr>
-  <tr>
-    <td width="190" valign="top"><strong>Video &amp; Motion</strong><br /><sub>Creative workflow</sub></td>
-    <td>
-      <a href="https://soumen-mandal.vercel.app">
-        <img src="https://skillicons.dev/icons?i=pr,ae,ps,ai&theme=dark" height="32" alt="Adobe Premiere Pro, After Effects, Photoshop, and Illustrator" />
-      </a>
-      <br />
-      <sub>Premiere Pro &middot; After Effects &middot; Photoshop &middot; Illustrator</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="190" valign="top"><strong>Workflow &amp; Tooling</strong><br /><sub>Used in projects</sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Vercel-18181B?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
-    </td>
-  </tr>
-  <tr>
-    <td width="190" valign="top"><strong>Actively Learning</strong><br /><sub>Current focus</sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python (actively learning)" />
-      <img src="https://img.shields.io/badge/Learning-AI_Engineering-18181B?style=for-the-badge&labelColor=6D28D9" alt="AI Engineering (actively learning)" />
-    </td>
-  </tr>
-</table>
-
-### GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/chiku1006">
-    <img height="168" src="https://github-readme-stats.vercel.app/api?username=chiku1006&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=8B949E&icon_color=818CF8&ring_color=A78BFA" alt="GitHub statistics card for chiku1006 showing total stars, commits, pull requests, issues, and repositories contributed to" />
-  </a>
-  <a href="https://github.com/chiku1006?tab=repositories">
-    <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiku1006&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=8B949E" alt="Most-used programming languages across chiku1006 public repositories" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/chiku1006">
-    <img height="168" src="https://streak-stats.demolab.com?user=chiku1006&hide_border=true&background=00000000&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=8B949E&currStreakNum=A78BFA&sideNums=8B949E&dates=6E7681&stroke=30363D" alt="GitHub contribution streak card for chiku1006 showing total contributions, current streak, and longest streak" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>If dynamic cards are temporarily unavailable, view live repositories and contributions directly on <a href="https://github.com/chiku1006">github.com/chiku1006</a>.</sub>
-</p>
-
-### Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/chiku1006/Video-Editing-Portfolio"><strong>Video-Editing-Portfolio</strong></a> &nbsp;<code>Live</code>
-      <br /><br />
-      Personal video editing and motion design portfolio site featuring curated work, bio, and showreel presentation.
-      <br /><br />
-      <sub><code>Next.js</code> &middot; <code>React</code> &middot; <code>TypeScript</code> &middot; <code>Tailwind CSS</code> &middot; <code>GSAP</code></sub>
-      <br /><br />
-      <a href="https://github.com/chiku1006/Video-Editing-Portfolio">Repository &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://soumen-mandal.vercel.app">Live Site &rarr;</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/chiku1006/3d-portfolio"><strong>3d-portfolio</strong></a>
-      <br /><br />
-      An interactive 3D web portfolio experiment showcasing personal work and bio in a spatial browser experience.
-      <br /><br />
-      <sub><code>Next.js</code> &middot; <code>React</code> &middot; <code>TypeScript</code> &middot; <code>Three.js</code> &middot; <code>GSAP</code></sub>
-      <br /><br />
-      <a href="https://github.com/chiku1006/3d-portfolio">Repository &rarr;</a>
-    </td>
-  </tr>
-</table>
-
-### Currently Exploring
-
-- **Python** — strengthening core fundamentals, automation scripts, and building small practical utilities.
-- **AI Engineering** — exploring how language models, prompts, and developer APIs come together in usable tools.
-- **Creative Development** — combining motion design instincts with interactive web layouts and 3D graphics.
+```yaml
+name: ch1ku-dev
+role: Python & AI Developer / Freelance Video Editor
+focus: Building practical Python & AI tools + visual storytelling
+learning: Machine Learning, LLMs, C++
+stack: Python, AI APIs, HTML/CSS/JS (basics), C++ (basics)
+location: Kolkata, India
+```
 
 ---
+
+## About Me
+
+I'm **Soumen Mandal** (`ch1ku-dev`), a developer from Kolkata, India, transitioning from freelance video editing into **Python and AI development**.
+
+Right now, I'm focused on building a solid engineering foundation—writing Python scripts, learning how LLM APIs and machine learning workflows work under the hood, and sharpening problem-solving with C++. My background in video production taught me how to ship under deadlines, structure information clearly, and pay attention to details that make a product feel intentional.
+
+---
+
+## Tech Stack
+
+**Python & AI** *(Primary Focus &mdash; Currently Learning)*  
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB)
+![Jupyter](https://img.shields.io/badge/Jupyter-18181B?style=flat-square&logo=jupyter&logoColor=F37626)
+![AI & LLMs](https://img.shields.io/badge/AI_%26_LLMs-Learning-6D28D9?style=flat-square&labelColor=18181B)
+
+**Web Development** *(Basics)*  
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
+
+**Systems & Fundamentals** *(Basics)*  
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=00599C)
+
+**Workflow & Tools**  
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-18181B?style=flat-square&labelColor=27272A)
+
+---
+
+## What I'm Building
+
+> Focusing on small, practical Python and AI tools to turn concepts into working code.
+
+### 1. AI Video Summarizer & Timestamp Helper *(In Progress)*
+- **Problem:** Reviewing long raw clips and client recordings manually slows down the editing workflow.
+- **What I'm Building:** A Python script that transcribes video audio and uses an LLM API to pull out key talking points and rough timestamps.
+- **Status:** `[In development — add GitHub repo link when public]`
+
+### 2. Media Folder & Asset Organizer CLI *(Planned / Prototype)*
+- **Problem:** Freelance video projects quickly accumulate unsorted footage, audio stems, exports, and project files.
+- **What I'm Building:** A lightweight Python CLI utility that sorts raw media into repeatable project directories by file type and date.
+- **Status:** `[Prototype — add GitHub repo link when ready]`
+
+### 3. Python & LLM Learning Sandbox *(Ongoing)*
+- **Problem:** Tutorials alone don't build intuition for API edge cases, prompt structure, or data handling.
+- **What I'm Building:** Focused mini-scripts covering LLM API calls, structured text extraction, and core Python/C++ exercises.
+- **Status:** `[Ongoing — add GitHub repo link]`
+
+---
+
+## Beyond Code: Freelance Video Editing
+
+Before leaning into software and AI, I built real-world experience as a **freelance video editor**. Editing for clients isn't just cutting clips—it's pacing a narrative, turning complex ideas into clear visuals, and delivering polished work on tight deadlines.
+
+That creative background directly shapes how I approach engineering: I care about clarity, user flow, and building AI tools that remove friction for creators and teams.
+
+- **Portfolio & Editing Work:** [soumen-mandal.vercel.app](https://soumen-mandal.vercel.app) *(swap in a direct `[Showreel Link]` if preferred)*
+
+---
+
+## GitHub Activity
+
+<details>
+<summary>View GitHub stats</summary>
+<br />
 
 <div align="center">
-
-### Connect
-
-<p>
-  <a href="https://soumen-mandal.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-soumen--mandal.vercel.app-18181B?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=6D28D9" alt="Portfolio: soumen-mandal.vercel.app" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/chiku1006">
-    <img src="https://img.shields.io/badge/GitHub-chiku1006-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=27272A" alt="GitHub: chiku1006" />
-  </a>
-</p>
-
-<sub>Kolkata, India</sub>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=8B949E&icon_color=A78BFA" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&text_color=4B5563&icon_color=6D28D9" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api?username=ch1ku-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=8B949E&icon_color=A78BFA" alt="GitHub statistics for ch1ku-dev" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&text_color=4B5563" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ch1ku-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=8B949E" alt="Top languages for ch1ku-dev" />
+  </picture>
 </div>
+
+</details>
+
+---
+
+## Connect
+
+Open to **Python/AI collaborations**, **junior developer opportunities**, and **freelance video editing inquiries**.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-soumen--mandal.vercel.app-6D28D9?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://soumen-mandal.vercel.app)
+[![Email](https://img.shields.io/badge/Email-your.email%40example.com-18181B?style=flat-square&logo=gmail&logoColor=FFFFFF)](mailto:your.email@example.com)
